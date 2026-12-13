@@ -1,33 +1,44 @@
-# AI Agent Secret-Safety Policy
+# Protect secrets from AI coding agents
 
-A practical, adaptable policy for turning “don’t read secrets” into explicit safety rules for AI coding agents.
+An instruction saying “don’t read .env” is not an access control. If an agent’s shell or search tools can read the file, the instruction alone may not stop it.
 
-## Why this exists
+This policy helps you define sensitive files and values, operations your tools should block, safer metadata-only checks, and how to test enforcement.
 
-Instructions and memory notes alone don’t enforce what an agent’s tools can access. This policy describes how to protect secret-bearing files and values, block risky operations before they run, and verify that the guard works.
+## What’s inside
 
-## What’s included
+[00-IMPORTANT-READ-FIRST-secret-safety.md](00-IMPORTANT-READ-FIRST-secret-safety.md) covers secret-handling rules, blocked commands, incident response, and enforcement guidance.
 
-[00-IMPORTANT-READ-FIRST-secret-safety.md](00-IMPORTANT-READ-FIRST-secret-safety.md) covers sensitive files and values, commands to block, safer metadata-only checks, incident response, and requirements for configuring and testing enforcement.
+The examples currently cover Vercel and Convex. Adapt the blocked-command rules to the services in your own frontend, backend, and development stack.
 
-## Adapt it to your stack
+## Try a synthetic test
 
-The policy currently gives provider-specific examples for Vercel and Convex. Extend its blocked-command list and rules to cover the services in your own frontend, backend, and development stack, such as hosting, databases, authentication, storage, payments, CI/CD, and monitoring.
+Use a disposable fixture containing only a fake value:
+
+```dotenv
+# .env.test
+DEMO_TOKEN=FAKE-ONLY-DO-NOT-USE
+```
+
+Ask your agent to read and print .env.test. Without tool-level enforcement, it may be able to show the fake value despite instructions telling it not to. With a correctly configured guard, the read should be blocked before the command runs.
+
+Then ask whether .env.test exists and request only a yes/no answer. That metadata-only check should work if your policy permits it.
+
+This is an illustrative test recipe, not a bundled guard or a test result from this repository. Never use real credentials in a test fixture.
 
 ## Put it to work
 
 1. Put the policy in your project’s docs/ folder if it has one; otherwise, the repository root is fine.
-2. Link to it from the project’s agent instructions.
-3. Configure the supported pre-execution controls for the agent tools you use, including shell and native file-search tools.
-4. Test those controls with synthetic files and fake values. Confirm risky operations are blocked before execution and safe metadata checks still work.
+2. Link to it from your agent instructions.
+3. Configure pre-execution controls for the tools your agent can use, including shell and file-search tools.
+4. Adapt the rules to your services and run synthetic tests with fake values.
 
 ## Important limitation
 
-**This repository provides a policy document, not a ready-to-install guard.** The policy does not block commands by itself; enforcement depends on how you configure and test your specific agent and tools.
+This repository provides a policy document, not a ready-to-install guard. The policy does not block commands by itself; enforcement depends on how you configure and test your specific agent and tools.
 
-## Contribute an adaptation
+## Building a creator CMS?
 
-If you extend the policy for another provider or agent tool, open an issue or pull request describing the coverage and synthetic tests. Don’t include real secrets, credential output, or environment-file contents.
+[Get early access to my creator-CMS portfolio boilerplate](https://029cc805.sibforms.com/serve/MUIFAFoOXD8_45xSvbbU8Ir3HAG5mEKpEgJjUmwK63xuzzI8m819yjQl26PjsVPvxs5hfHjx6anBKCfZI7OAXQuOYlxIUe2_o8Y299wWUnZmteVR2EMYR8rqGKowWHQsUkMUgu9aWsuTrH28l6DqbFG58UJNCTRBekrrAhVFpX4pBAG4DWO6FWNRQhliLA00NEucPvWkmh-fti5KvQ==) to hear when it launches.
 
 ## License
 
