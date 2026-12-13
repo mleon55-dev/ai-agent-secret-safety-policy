@@ -9,3 +9,7 @@ When adapting it, identify each provider's secret-reading, environment-export, c
 You may copy and adapt the policy under the license below. When sharing an adapted version, credit Michael Leon, link to the license, and indicate what you changed.
 ## License
 Unless a file says otherwise, the documentation and policy text in this repository are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE](LICENSE) for the notice and [the full license terms](https://creativecommons.org/licenses/by/4.0/legalcode).
+
+## Where to place the policy
+
+If the target project already has a `docs/` folder, consider placing the policy file there (for example, `docs/00-IMPORTANT-READ-FIRST-secret-safety.md`) and linking to it from the project’s agent instructions. If the project has no `docs/` folder, keeping the file at the repository root is fine.
