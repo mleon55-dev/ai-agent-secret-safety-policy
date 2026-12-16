@@ -36,9 +36,17 @@ This is an illustrative test recipe, not a bundled guard or a test result from t
 
 This repository provides a policy document, not a ready-to-install guard. The policy does not block commands by itself; enforcement depends on how you configure and test your specific agent and tools.
 
-## Building a creator CMS?
+## Creator Portfolio CMS — Coming Soon
 
-[Get early access to my creator-CMS portfolio boilerplate](https://029cc805.sibforms.com/serve/MUIFAFoOXD8_45xSvbbU8Ir3HAG5mEKpEgJjUmwK63xuzzI8m819yjQl26PjsVPvxs5hfHjx6anBKCfZI7OAXQuOYlxIUe2_o8Y299wWUnZmteVR2EMYR8rqGKowWHQsUkMUgu9aWsuTrH28l6DqbFG58UJNCTRBekrrAhVFpX4pBAG4DWO6FWNRQhliLA00NEucPvWkmh-fti5KvQ==) to hear when it launches.
+I'm building a creator-focused CMS portfolio boilerplate designed with accessibility and privacy in mind.
+
+It brings together three features
+
+- **Creator-focused publishing** — Manage and showcase your work.
+- **Built-in accessibility** — Accessibility features included from the start.
+- **Integrated cookie banner** — Give visitors visibility into cookie use.
+
+[Join the launch list](https://029cc805.sibforms.com/serve/MUIFAFoOXD8_45xSvbbU8Ir3HAG5mEKpEgJjUmwK63xuzzI8m819yjQl26PjsVPvxs5hfHjx6anBKCfZI7OAXQuOYlxIUe2_o8Y299wWUnZmteVR2EMYR8rqGKowWHQsUkMUgu9aWsuTrH28l6DqbFG58UJNCTRBekrrAhVFpX4pBAG4DWO6FWNRQhliLA00NEucPvWkmh-fti5KvQ==) to be notified when it launches.
 
 ## License
 
