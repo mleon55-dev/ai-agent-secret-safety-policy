@@ -36,7 +36,7 @@ This is an illustrative test recipe, not a bundled guard or a test result from t
 
 This repository provides a policy document, not a ready-to-install guard. The policy does not block commands by itself; enforcement depends on how you configure and test your specific agent and tools.
 
-## Want to hear when Creator Portfolio CMS launches?
+## Need a portfolio CMS? Save yourself the setup.
 
 I'm building a creator-focused CMS portfolio boilerplate designed with accessibility and privacy in mind.
 
